@@ -1,5 +1,7 @@
 # WASM AI Agent
 
+[![Build Verification Passed](https://img.shields.io/badge/Build%20Verification-Passed-success)](docs/BUILD_VERIFICATION.md)
+
 A high-performance, modular WebAssembly-based AI agent designed for seamless integration with Open WebUI and local LLM orchestration runtimes.
 
 ## Overview
